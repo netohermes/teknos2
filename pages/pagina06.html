@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>§ 06 · Calculadora — Teknos v.2.0</title>
+    <link rel="stylesheet" href="../css/estilo.css?v=4" />
+    <script src="../js/script.js" defer></script>
+    <script src="../js/pagina06.js" defer></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap masthead__bar">
+        <span><span class="dot"></span>TEKNOS · v.2.0</span>
+        <span>ISSUE Nº 01 · MAIO 2026</span>
+        <span>§ 06 · CALCULADORA</span>
+        <span>P. 048 / 064</span>
+      </div>
+      <div class="wrap masthead__hero">
+        <a href="../index.html" class="masthead__logo">Teknos<span>.</span></a>
+        <div class="masthead__meta">
+          <strong>Calculadora de custos.</strong><br />
+          Quanto custa uma resposta?<br />
+          Configure e compare 9 modelos.
+        </div>
+      </div>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span> Menu
+      </button>
+      <nav class="masthead__nav" id="nav">
+        <div class="wrap">
+          <ul>
+            <li><a href="../index.html">Capa</a></li>
+            <li><a href="pagina01.html">Comparativo</a></li>
+            <li><a href="pagina02.html">Notícias</a></li>
+            <li><a href="pagina04.html">Mapas</a></li>
+            <li><a href="pagina03.html">Newsletter</a></li>
+            <li><a href="pagina06.html" class="is-active">Calculadora</a></li>
+            <li><a href="pagina05.html">Assinatura</a></li>
+            <li><a href="pagina07.html">Equipe</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="calc-page">
+      <section class="page-head">
+        <div class="wrap">
+          <div class="page-head__top">
+            <span><span class="num">§ 06.00</span> · Calculadora de custos</span>
+            <span>9 modelos · USD / BRL</span>
+          </div>
+          <h1>
+            Quanto custa<br />
+            <em>uma resposta.</em>
+          </h1>
+          <p class="page-head__lead">
+            Configure seu cenário de uso e veja em tempo real quanto vai
+            gastar com cada modelo de IA — em dólar e em real.
+          </p>
+        </div>
+      </section>
+
+      <section style="padding-top: var(--s-5);">
+        <div class="wrap">
+          <div class="calc-grid">
+            <div class="calc-inputs">
+              <div class="calc-field">
+                <label for="modelo">[ 01 ] Modelo</label>
+                <select id="modelo" class="calc-select">
+                  <option value="gpt-4o">GPT-4o · $2,50 / $10,00 por M tokens</option>
+                  <option value="gpt-4o-mini">GPT-4o mini · $0,15 / $0,60</option>
+                  <option value="claude-opus">Claude Opus 4 · $15,00 / $75,00</option>
+                  <option value="claude-sonnet" selected>Claude Sonnet 4 · $3,00 / $15,00</option>
+                  <option value="claude-haiku">Claude Haiku 4.5 · $1,00 / $5,00</option>
+                  <option value="gemini-pro">Gemini 1.5 Pro · $1,25 / $5,00</option>
+                  <option value="gemini-flash">Gemini 1.5 Flash · $0,075 / $0,30</option>
+                  <option value="deepseek">DeepSeek V3 · $0,27 / $1,10</option>
+                  <option value="llama-405b">Llama 3.1 405B · $5,00 / $5,00</option>
+                </select>
+                <span class="calc-hint">Preço de entrada / saída por milhão de tokens (USD).</span>
+              </div>
+
+              <div class="calc-field">
+                <label for="tokensIn">[ 02 ] Tokens de entrada / req</label>
+                <input type="number" id="tokensIn" class="calc-input" value="1000" min="0" step="100" />
+                <span class="calc-hint">Tamanho médio do prompt + contexto.</span>
+              </div>
+
+              <div class="calc-field">
+                <label for="tokensOut">[ 03 ] Tokens de saída / req</label>
+                <input type="number" id="tokensOut" class="calc-input" value="500" min="0" step="100" />
+                <span class="calc-hint">Tamanho médio da resposta gerada.</span>
+              </div>
+
+              <div class="calc-field">
+                <label for="reqDia">[ 04 ] Requisições / dia</label>
+                <input type="number" id="reqDia" class="calc-input" value="1000" min="0" step="100" />
+                <span class="calc-hint">Volume estimado de chamadas diárias.</span>
+              </div>
+            </div>
+
+            <div class="calc-results">
+              <div class="calc-result">
+                <div>
+                  <div class="calc-result__label">Custo por requisição</div>
+                  <span class="calc-result__brl" id="reqBRL">R$ 0,00</span>
+                </div>
+                <div class="calc-result__value" id="custoReq">$0,00</div>
+              </div>
+              <div class="calc-result">
+                <div>
+                  <div class="calc-result__label">Custo diário</div>
+                  <span class="calc-result__brl" id="diaBRL">R$ 0,00</span>
+                </div>
+                <div class="calc-result__value" id="custoDia">$0,00</div>
+              </div>
+              <div class="calc-result calc-result--feat">
+                <div>
+                  <div class="calc-result__label">Custo mensal · 30d</div>
+                  <span class="calc-result__brl" id="mesBRL">R$ 0,00</span>
+                </div>
+                <div class="calc-result__value" id="custoMes">$0,00</div>
+              </div>
+              <div class="calc-result">
+                <div>
+                  <div class="calc-result__label">Custo anual · 365d</div>
+                  <span class="calc-result__brl" id="anoBRL">R$ 0,00</span>
+                </div>
+                <div class="calc-result__value" id="custoAno">$0,00</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="calc-chart-section">
+        <div class="wrap">
+          <div class="calc-chart-section__head">
+            <h2>Comparação entre modelos<br /><em style="font-style:normal; font-variation-settings:'opsz' 64,'wdth' 75,'wght' 400; color:var(--ink-2);">/ custo mensal</em></h2>
+            <span class="kicker">Tabela 03 · 9 modelos</span>
+          </div>
+          <div class="chart" id="grafico"></div>
+          <p class="compare-note" style="margin-top: var(--s-3);">Preços baseados nas tabelas públicas de cada provedor</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <div class="wrap">
+        <div class="colophon__grid">
+          <div>
+            <div class="colophon__title">Teknos<em>.</em></div>
+            <p style="margin-top: var(--s-3); max-width: 32ch; color: var(--bone-2); font-size: 14.5px;">
+              Publicação independente sobre tecnologia, inteligência artificial e os dispositivos que reorganizam a vida cotidiana.
+            </p>
+          </div>
+          <div class="colophon__col">
+            <h4>Edição</h4>
+            <ul>
+              <li><a href="pagina02.html">Notícias</a></li>
+              <li><a href="pagina01.html">Comparativo</a></li>
+              <li><a href="pagina04.html">Mapas</a></li>
+              <li><a href="pagina06.html">Calculadora</a></li>
+            </ul>
+          </div>
+          <div class="colophon__col">
+            <h4>Conta</h4>
+            <ul>
+              <li><a href="pagina03.html">Newsletter</a></li>
+              <li><a href="pagina05.html">Assinar</a></li>
+              <li><a href="pagina07.html">Equipe</a></li>
+            </ul>
+          </div>
+          <div class="colophon__col">
+            <h4>Colofão</h4>
+            <ul style="font-family: var(--f-mono); font-size: 12px; color: var(--bone-2);">
+              <li>Plus Jakarta Sans / display + corpo</li>
+              <li>JetBrains Mono / meta</li>
+            </ul>
+          </div>
+        </div>
+        <div class="colophon__base">
+          <span>© 2026 Teknos · Issue Nº 01 · v.2.0</span>
+          <span>FUMEC — Introdução à Programação Web</span>
+          <span>Belo Horizonte / Brasil · BR-MG</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

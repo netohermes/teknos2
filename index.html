@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teknos · v.2.0 — Uma revista sobre tecnologia</title>
+    <meta name="description" content="Teknos · Issue Nº 01 · Maio 2026. Uma revista sobre o que a tecnologia está fazendo com a gente." />
+    <link rel="stylesheet" href="css/estilo.css?v=4" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap masthead__bar">
+        <span><span class="dot"></span>TEKNOS · v.2.0</span>
+        <span>ISSUE Nº 01 · MAIO 2026</span>
+        <span>BR-MG · 19°55′S 43°56′W</span>
+        <span>P. 001 / 064</span>
+      </div>
+
+      <div class="wrap masthead__hero">
+        <a href="index.html" class="masthead__logo">Teknos<span>.</span></a>
+        <div class="masthead__meta">
+          <strong>Uma revista sobre o que</strong><br />
+          a tecnologia está fazendo com a gente.
+        </div>
+      </div>
+
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span> Menu
+      </button>
+
+      <nav class="masthead__nav" id="nav">
+        <div class="wrap">
+          <ul>
+            <li><a href="index.html" class="is-active">Capa</a></li>
+            <li><a href="pages/pagina01.html">Comparativo</a></li>
+            <li><a href="pages/pagina02.html">Notícias</a></li>
+            <li><a href="pages/pagina04.html">Mapas</a></li>
+            <li><a href="pages/pagina03.html">Newsletter</a></li>
+            <li><a href="pages/pagina06.html">Calculadora</a></li>
+            <li><a href="pages/pagina05.html">Assinatura</a></li>
+            <li><a href="pages/pagina07.html">Equipe</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- COVER · Apple-style hero -->
+      <section class="cover">
+        <div class="wrap">
+          <div class="cover__inner">
+            <span class="cover__eyebrow">Issue Nº 01 — Maio 2026</span>
+
+            <h1 class="cover__title">
+              A máquina<br />
+              <em>aprendeu</em><br />
+              <span class="spot">a escrever.</span>
+            </h1>
+
+            <p class="cover__lead">
+              Em 18 meses, modelos generativos saíram do laboratório e
+              ocuparam todas as interfaces. Esta edição é um balanço
+              técnico do que mudou — e do que ainda está em disputa.
+            </p>
+
+            <div class="cover__cta">
+              <a href="#sumario" class="btn btn--solid">
+                Ler o sumário <span class="arrow">→</span>
+              </a>
+              <a href="pages/pagina05.html" class="btn">Assinar Teknos Pro</a>
+            </div>
+
+            <div class="cover__stats">
+              <div class="cover__stat">
+                <div class="cover__stat-num">9</div>
+                <div class="cover__stat-label">Modelos<br />comparados</div>
+              </div>
+              <div class="cover__stat">
+                <div class="cover__stat-num">64</div>
+                <div class="cover__stat-label">Páginas de<br />reportagem</div>
+              </div>
+              <div class="cover__stat">
+                <div class="cover__stat-num">12k+</div>
+                <div class="cover__stat-label">Leitores na<br />newsletter</div>
+              </div>
+              <div class="cover__stat">
+                <div class="cover__stat-num">∞</div>
+                <div class="cover__stat-label">Coisas<br />em disputa</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LEAD STORY -->
+      <section class="lead-story">
+        <div class="wrap">
+          <div class="lead-story__inner">
+            <div class="lead-story__head">
+              <span class="kicker kicker--accent">§ 01.01 · Lead Story</span>
+              <span class="mono" style="font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-3);">Leitura · 8 min</span>
+            </div>
+            <div class="lead-story__grid">
+              <aside class="lead-story__meta">
+                <b>POR</b><br />
+                Redação Teknos<br /><br />
+                <b>ILUSTRAÇÃO</b><br />
+                Estúdio Veta<br /><br />
+                <b>EDITORIA</b><br />
+                Capa<br /><br />
+                <b>SEÇÃO</b><br />
+                § 01 · Pesquisa<br /><br />
+                <b>TEMPO</b><br />
+                Maio · 2026
+              </aside>
+              <div class="lead-story__body">
+                <h2>
+                  Quando o software<br />
+                  <em>aprendeu a duvidar.</em>
+                </h2>
+                <p>
+                  Os primeiros modelos de raciocínio chegaram entre o fim
+                  de 2025 e o início de 2026 e mudaram a forma como
+                  pensamos sobre inteligência em código. Eles param.
+                  Hesitam. Reconsideram. E, no fim, entregam respostas
+                  que máquinas não costumavam ser capazes de formular.
+                  Nesta edição inaugural, mapeamos as nove plataformas
+                  que estão reescrevendo a fronteira — e o preço
+                  técnico, financeiro e político de cada decisão.
+                </p>
+                <div style="margin-top: var(--s-5); display:flex; gap: 12px; flex-wrap:wrap;">
+                  <a href="pages/pagina02.html" class="btn">
+                    Ler matéria completa <span class="arrow">→</span>
+                  </a>
+                  <a href="pages/pagina01.html" class="btn btn--ghost">
+                    Ver comparativo
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUMÁRIO / TOC -->
+      <section class="toc" id="sumario">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Sumário<br /><em>/ table of contents</em></h2>
+            <span class="kicker">8 seções · 64 páginas</span>
+          </div>
+          <div class="toc__list">
+            <a class="toc__row" href="pages/pagina01.html">
+              <span class="toc__num">02</span>
+              <div>
+                <div class="toc__title">Comparativo técnico</div>
+                <div class="toc__deck">9 modelos lado a lado: preço, contexto, licenciamento.</div>
+              </div>
+              <span class="toc__arrow">→</span>
+            </a>
+            <a class="toc__row" href="pages/pagina02.html">
+              <span class="toc__num">03</span>
+              <div>
+                <div class="toc__title">Notícias</div>
+                <div class="toc__deck">12 histórias filtráveis por categoria e busca textual.</div>
+              </div>
+              <span class="toc__arrow">→</span>
+            </a>
+            <a class="toc__row" href="pages/pagina04.html">
+              <span class="toc__num">04</span>
+              <div>
+                <div class="toc__title">Mapas do território</div>
+                <div class="toc__deck">Dois portais: ecossistema de IA e ecossistema de dispositivos.</div>
+              </div>
+              <span class="toc__arrow">→</span>
+            </a>
+            <a class="toc__row" href="pages/pagina03.html">
+              <span class="toc__num">05</span>
+              <div>
+                <div class="toc__title">Newsletter</div>
+                <div class="toc__deck">12.847 leitores recebem a curadoria semanal.</div>
+              </div>
+              <span class="toc__arrow">→</span>
+            </a>
+            <a class="toc__row" href="pages/pagina06.html">
+              <span class="toc__num">06</span>
+              <div>
+                <div class="toc__title">Calculadora de custos</div>
+                <div class="toc__deck">Quanto custa uma resposta? Configure e compare 9 modelos.</div>
+              </div>
+              <span class="toc__arrow">→</span>
+            </a>
+            <a class="toc__row" href="pages/pagina05.html">
+              <span class="toc__num">07</span>
+              <div>
+                <div class="toc__title">Assinatura Pro</div>
+                <div class="toc__deck">Três planos para conteúdo, dados e comunidade.</div>
+              </div>
+              <span class="toc__arrow">→</span>
+            </a>
+            <a class="toc__row" href="pages/pagina07.html">
+              <span class="toc__num">08</span>
+              <div>
+                <div class="toc__title">Equipe</div>
+                <div class="toc__deck">Quem fez esta edição e o que trouxe pra mesa.</div>
+              </div>
+              <span class="toc__arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- STORIES GRID -->
+      <section class="stories">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Destaques<br /><em>desta edição.</em></h2>
+            <span class="kicker kicker--accent">6 histórias selecionadas</span>
+          </div>
+          <div class="stories__grid">
+            <article class="story story--feat">
+              <div class="story__meta">
+                <span>§ 03 · CAPA</span>
+                <span>05.2026</span>
+              </div>
+              <h3>O ano em que a IA aprendeu a recusar trabalho.</h3>
+              <p>Modelos novos começaram a se posicionar antes de responder — declinando tarefas, propondo alternativas, pedindo contexto. Uma análise de seis casos.</p>
+              <div class="story__foot">
+                <span class="story__tag">Reportagem</span>
+                <span>P. 020</span>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="story__meta">
+                <span>§ 03 · HARDWARE</span>
+                <span>04.2026</span>
+              </div>
+              <h3>Chips dedicados a IA local invadem o desktop.</h3>
+              <p>Apple Silicon M5, AMD Ryzen AI, Intel Lunar Lake. A guerra do NPU mudou o que esperamos de um laptop.</p>
+              <div class="story__foot">
+                <span class="story__tag">Análise</span>
+                <span>P. 024</span>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="story__meta">
+                <span>§ 03 · REGULAÇÃO</span>
+                <span>04.2026</span>
+              </div>
+              <h3>A LGPD encontra os modelos de fundação.</h3>
+              <p>O que a ANPD decidiu, o que ainda está em consulta, e o que muda na prática para quem desenvolve produto.</p>
+              <div class="story__foot">
+                <span class="story__tag">Política</span>
+                <span>P. 026</span>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="story__meta">
+                <span>§ 03 · CULTURA</span>
+                <span>04.2026</span>
+              </div>
+              <h3>O que aconteceu com a internet criativa.</h3>
+              <p>Designers, ilustradores e roteiristas em quatro depoimentos sobre conviver com uma máquina que copia melhor a cada release.</p>
+              <div class="story__foot">
+                <span class="story__tag">Ensaio</span>
+                <span>P. 028</span>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="story__meta">
+                <span>§ 03 · BUSINESS</span>
+                <span>03.2026</span>
+              </div>
+              <h3>Quanto custa rodar um produto com IA em 2026.</h3>
+              <p>Três startups brasileiras abrem a planilha — e mostram em que ponto a economia de unidade começa a fechar.</p>
+              <div class="story__foot">
+                <span class="story__tag">Caso BR</span>
+                <span>P. 032</span>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="story__meta">
+                <span>§ 03 · FUTURO</span>
+                <span>03.2026</span>
+              </div>
+              <h3>Robôs humanoides saem dos vídeos virais.</h3>
+              <p>Optimus, Figure 02, Unitree G1. Mapeamento dos primeiros pilotos industriais brasileiros e da regulação que ainda não existe.</p>
+              <div class="story__foot">
+                <span class="story__tag">Reportagem</span>
+                <span>P. 036</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUOTE SPREAD -->
+      <section class="quote-spread">
+        <div class="wrap quote-spread__inner">
+          <div class="quote-spread__head">
+            <span class="accent">●</span> Citação do editor · § 01.03
+          </div>
+          <blockquote>
+            A tecnologia<br />
+            <em>parou de pedir</em><br />
+            permissão.
+          </blockquote>
+          <div class="quote-spread__attr">
+            — Editorial · Teknos · Issue Nº 01 · Maio · 2026
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <div class="wrap">
+        <div class="colophon__grid">
+          <div>
+            <div class="colophon__title">Teknos<em>.</em></div>
+            <p style="margin-top: var(--s-3); max-width: 32ch; color: var(--ink-2); font-size: 14.5px;">
+              Publicação independente sobre tecnologia, inteligência artificial e os dispositivos que reorganizam a vida cotidiana.
+            </p>
+          </div>
+          <div class="colophon__col">
+            <h4>Edição</h4>
+            <ul>
+              <li><a href="pages/pagina02.html">Notícias</a></li>
+              <li><a href="pages/pagina01.html">Comparativo</a></li>
+              <li><a href="pages/pagina04.html">Mapas</a></li>
+              <li><a href="pages/pagina06.html">Calculadora</a></li>
+            </ul>
+          </div>
+          <div class="colophon__col">
+            <h4>Conta</h4>
+            <ul>
+              <li><a href="pages/pagina03.html">Newsletter</a></li>
+              <li><a href="pages/pagina05.html">Assinar Pro</a></li>
+              <li><a href="pages/pagina07.html">Equipe</a></li>
+            </ul>
+          </div>
+          <div class="colophon__col">
+            <h4>Colofão</h4>
+            <ul style="font-family: var(--f-mono); font-size: 12px; color: var(--ink-2);">
+              <li>Plus Jakarta Sans / display + corpo</li>
+              <li>JetBrains Mono / meta</li>
+            </ul>
+          </div>
+        </div>
+        <div class="colophon__base">
+          <span>© 2026 Teknos · Issue Nº 01 · v.2.0</span>
+          <span>FUMEC — Introdução à Programação Web</span>
+          <span>Belo Horizonte / Brasil · BR-MG</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

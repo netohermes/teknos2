@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>§ 04 · Mapas — Teknos v.2.0</title>
+    <link rel="stylesheet" href="../css/estilo.css?v=4" />
+    <script src="../js/script.js" defer></script>
+    <script src="../js/pagina04.js" defer></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap masthead__bar">
+        <span><span class="dot"></span>TEKNOS · v.2.0</span>
+        <span>ISSUE Nº 01 · MAIO 2026</span>
+        <span>§ 04 · MAPAS DO TERRITÓRIO</span>
+        <span>P. 030 / 064</span>
+      </div>
+      <div class="wrap masthead__hero">
+        <a href="../index.html" class="masthead__logo">Teknos<span>.</span></a>
+        <div class="masthead__meta">
+          <strong>Dois mapas, dois territórios.</strong><br />
+          Escolha o portal e mergulhe<br />
+          na cartografia.
+        </div>
+      </div>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span> Menu
+      </button>
+      <nav class="masthead__nav" id="nav">
+        <div class="wrap">
+          <ul>
+            <li><a href="../index.html">Capa</a></li>
+            <li><a href="pagina01.html">Comparativo</a></li>
+            <li><a href="pagina02.html">Notícias</a></li>
+            <li><a href="pagina04.html" class="is-active">Mapas</a></li>
+            <li><a href="pagina03.html">Newsletter</a></li>
+            <li><a href="pagina06.html">Calculadora</a></li>
+            <li><a href="pagina05.html">Assinatura</a></li>
+            <li><a href="pagina07.html">Equipe</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-head">
+        <div class="wrap">
+          <div class="page-head__top">
+            <span><span class="num">§ 04.00</span> · Mapas do território</span>
+            <span>2 portais · 12 categorias</span>
+          </div>
+          <h1>
+            Dois mapas.<br />
+            <em>Um território<br />em disputa.</em>
+          </h1>
+          <p class="page-head__lead">
+            De um lado, o ecossistema de modelos de IA — invisíveis,
+            instantâneos, ubíquos. Do outro, os dispositivos físicos que
+            ainda precisamos segurar. Escolha por onde começar.
+          </p>
+        </div>
+      </section>
+
+      <!-- PORTAIS -->
+      <section class="portals">
+        <div class="wrap">
+          <div class="portals__intro">
+            <span class="kicker kicker--accent">Escolha um portal</span>
+            <span class="mono" style="font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-2);">Fig. 03 · Cartografia comparada</span>
+          </div>
+
+          <div class="portals__grid">
+            <!-- PORTAL A · IA -->
+            <button class="portal" data-portal="ia" aria-label="Abrir portal de Inteligência Artificial">
+              <div class="portal__head">
+                <span>§ 04.A · Portal Alpha</span>
+                <span class="portal__num">FIG. 03.A</span>
+              </div>
+              <h2 class="portal__title">
+                Inteligência<br />Artificial
+              </h2>
+              <p class="portal__desc">
+                Seis territórios do raciocínio sintético — dos LLMs aos
+                agentes autônomos. Diagrama de rede com 6 nós conectados.
+              </p>
+
+              <div class="portal__art">
+                <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true">
+                  <!-- Isometric grid bg (subtle) -->
+                  <g opacity="0.15">
+                    <line x1="0" y1="50" x2="600" y2="50" />
+                    <line x1="0" y1="150" x2="600" y2="150" />
+                    <line x1="0" y1="250" x2="600" y2="250" />
+                    <line x1="0" y1="350" x2="600" y2="350" />
+                    <line x1="100" y1="0" x2="100" y2="400" />
+                    <line x1="200" y1="0" x2="200" y2="400" />
+                    <line x1="300" y1="0" x2="300" y2="400" />
+                    <line x1="400" y1="0" x2="400" y2="400" />
+                    <line x1="500" y1="0" x2="500" y2="400" />
+                  </g>
+
+                  <!-- Central core -->
+                  <g transform="translate(300 200)">
+                    <circle r="40" stroke-dasharray="3 4" />
+                    <circle r="28" />
+                    <circle r="12" fill="currentColor" />
+                    <circle r="4" fill="#050507" />
+                    <text x="0" y="60" text-anchor="middle" font-family="Geist Mono, monospace" font-size="9" fill="currentColor" stroke="none" letter-spacing="0.15em">CORE · N=06</text>
+                  </g>
+
+                  <!-- Connection lines from core to 6 nodes -->
+                  <g stroke-width="0.8">
+                    <line x1="300" y1="200" x2="120" y2="80" />
+                    <line x1="300" y1="200" x2="480" y2="80" />
+                    <line x1="300" y1="200" x2="540" y2="200" />
+                    <line x1="300" y1="200" x2="480" y2="320" />
+                    <line x1="300" y1="200" x2="120" y2="320" />
+                    <line x1="300" y1="200" x2="60" y2="200" />
+                  </g>
+
+                  <!-- 6 nodes with labels -->
+                  <g font-family="Geist Mono, monospace" font-size="10" fill="currentColor" letter-spacing="0.12em">
+                    <!-- NW -->
+                    <circle cx="120" cy="80" r="16" stroke-width="1.4" />
+                    <circle cx="120" cy="80" r="3" fill="currentColor" stroke="none" />
+                    <text x="120" y="50" text-anchor="middle" stroke="none">01 · LLM</text>
+                    <!-- NE -->
+                    <circle cx="480" cy="80" r="16" stroke-width="1.4" />
+                    <rect x="476" y="76" width="8" height="8" fill="currentColor" stroke="none" />
+                    <text x="480" y="50" text-anchor="middle" stroke="none">02 · IMAGE</text>
+                    <!-- E -->
+                    <circle cx="540" cy="200" r="16" stroke-width="1.4" />
+                    <polygon points="538,196 544,200 538,204" fill="currentColor" stroke="none" />
+                    <text x="540" y="235" text-anchor="middle" stroke="none">03 · VIDEO</text>
+                    <!-- SE -->
+                    <circle cx="480" cy="320" r="16" stroke-width="1.4" />
+                    <path d="M474 320 L478 316 L482 320 L486 316" stroke-width="1.4" />
+                    <text x="480" y="355" text-anchor="middle" stroke="none">04 · CODE</text>
+                    <!-- SW -->
+                    <circle cx="120" cy="320" r="16" stroke-width="1.4" />
+                    <line x1="114" y1="320" x2="126" y2="320" stroke-width="1.4" />
+                    <line x1="118" y1="316" x2="118" y2="324" stroke-width="1.4" />
+                    <line x1="122" y1="313" x2="122" y2="327" stroke-width="1.4" />
+                    <text x="120" y="355" text-anchor="middle" stroke="none">05 · AUDIO</text>
+                    <!-- W -->
+                    <circle cx="60" cy="200" r="16" stroke-width="1.4" />
+                    <polygon points="60,192 67,200 60,208 53,200" fill="currentColor" stroke="none" />
+                    <text x="60" y="235" text-anchor="middle" stroke="none">06 · AGENTS</text>
+                  </g>
+
+                  <!-- Corner annotations -->
+                  <g font-family="Geist Mono, monospace" font-size="8" fill="currentColor" stroke="none" opacity="0.6" letter-spacing="0.18em">
+                    <text x="10" y="14">FIG. 03.A · IA</text>
+                    <text x="590" y="14" text-anchor="end">AXO 30°</text>
+                    <text x="10" y="394">v.2.0 · 2026</text>
+                    <text x="590" y="394" text-anchor="end">SCALE 1:1</text>
+                  </g>
+
+                  <!-- Corner brackets -->
+                  <g stroke-width="1">
+                    <path d="M 4 4 L 24 4 M 4 4 L 4 24" />
+                    <path d="M 596 4 L 576 4 M 596 4 L 596 24" />
+                    <path d="M 4 396 L 24 396 M 4 396 L 4 376" />
+                    <path d="M 596 396 L 576 396 M 596 396 L 596 376" />
+                  </g>
+                </svg>
+              </div>
+
+              <div class="portal__foot">
+                <span class="portal__caption">6 categorias · ≈ 36 modelos</span>
+                <span class="portal__cta">Explorar mapa <span aria-hidden="true">→</span></span>
+              </div>
+            </button>
+
+            <!-- PORTAL B · DISPOSITIVOS -->
+            <button class="portal" data-portal="obj" aria-label="Abrir portal de Dispositivos Físicos">
+              <div class="portal__head">
+                <span>§ 04.B · Portal Beta</span>
+                <span class="portal__num">FIG. 03.B</span>
+              </div>
+              <h2 class="portal__title">
+                Dispositivos<br />Físicos
+              </h2>
+              <p class="portal__desc">
+                Vista expandida de seis arquétipos de hardware — do bolso
+                ao laboratório. Desenho técnico com chamadas e legendas.
+              </p>
+
+              <div class="portal__art">
+                <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true">
+                  <!-- Subtle grid -->
+                  <g opacity="0.15">
+                    <line x1="0" y1="200" x2="600" y2="200" stroke-dasharray="2 4" />
+                    <line x1="300" y1="0" x2="300" y2="400" stroke-dasharray="2 4" />
+                  </g>
+
+                  <!-- Device 01 · PHONE (top left) -->
+                  <g transform="translate(80 70)">
+                    <rect x="0" y="0" width="32" height="64" rx="3" stroke-width="1.2" />
+                    <rect x="3" y="6" width="26" height="48" stroke-width="0.6" />
+                    <circle cx="16" cy="60" r="1.5" fill="currentColor" stroke="none" />
+                    <line x1="12" y1="2" x2="20" y2="2" stroke-width="0.8" />
+                    <!-- Leader -->
+                    <line x1="32" y1="32" x2="58" y2="32" stroke-width="0.6" />
+                    <circle cx="58" cy="32" r="2" fill="currentColor" stroke="none" />
+                    <text x="62" y="30" font-family="Geist Mono, monospace" font-size="9" fill="currentColor" stroke="none" letter-spacing="0.12em">01</text>
+                    <text x="62" y="40" font-family="Geist Mono, monospace" font-size="8" fill="currentColor" stroke="none" letter-spacing="0.1em">PHONE</text>
+                  </g>
+
+                  <!-- Device 02 · LAPTOP (top center) -->
+                  <g transform="translate(260 80)">
+                    <path d="M0 0 L72 0 L80 36 L-8 36 Z" stroke-width="1.2" />
+                    <rect x="6" y="4" width="60" height="28" stroke-width="0.6" />
+                    <line x1="32" y1="36" x2="40" y2="36" stroke-width="2" />
+                    <!-- Leader -->
+                    <line x1="36" y1="-8" x2="36" y2="-22" stroke-width="0.6" />
+                    <circle cx="36" cy="-22" r="2" fill="currentColor" stroke="none" />
+                    <text x="36" y="-32" text-anchor="middle" font-family="Geist Mono, monospace" font-size="9" fill="currentColor" stroke="none" letter-spacing="0.12em">02</text>
+                    <text x="36" y="-44" text-anchor="middle" font-family="Geist Mono, monospace" font-size="8" fill="currentColor" stroke="none" letter-spacing="0.1em">LAPTOP</text>
+                  </g>
+
+                  <!-- Device 03 · WATCH (top right) -->
+                  <g transform="translate(460 76)">
+                    <rect x="0" y="14" width="38" height="36" rx="6" stroke-width="1.2" />
+                    <rect x="4" y="18" width="30" height="28" stroke-width="0.6" />
+                    <line x1="14" y1="0" x2="14" y2="14" stroke-width="2" />
+                    <line x1="24" y1="0" x2="24" y2="14" stroke-width="2" />
+                    <line x1="14" y1="50" x2="14" y2="64" stroke-width="2" />
+                    <line x1="24" y1="50" x2="24" y2="64" stroke-width="2" />
+                    <circle cx="42" cy="32" r="2" stroke-width="1" />
+                    <!-- Leader -->
+                    <line x1="0" y1="32" x2="-22" y2="32" stroke-width="0.6" />
+                    <circle cx="-22" cy="32" r="2" fill="currentColor" stroke="none" />
+                    <text x="-26" y="30" text-anchor="end" font-family="Geist Mono, monospace" font-size="9" fill="currentColor" stroke="none" letter-spacing="0.12em">03</text>
+                    <text x="-26" y="40" text-anchor="end" font-family="Geist Mono, monospace" font-size="8" fill="currentColor" stroke="none" letter-spacing="0.1em">WATCH</text>
+                  </g>
+
+                  <!-- Device 04 · AR/VR (bottom left) -->
+                  <g transform="translate(70 280)">
+                    <path d="M0 12 Q0 0 18 0 L62 0 Q80 0 80 12 L80 28 Q80 38 62 38 L52 38 Q46 32 40 32 Q34 32 28 38 L18 38 Q0 38 0 28 Z" stroke-width="1.2" />
+                    <circle cx="20" cy="19" r="6" stroke-width="0.8" />
+                    <circle cx="60" cy="19" r="6" stroke-width="0.8" />
+                    <circle cx="20" cy="19" r="2" fill="currentColor" stroke="none" />
+                    <circle cx="60" cy="19" r="2" fill="currentColor" stroke="none" />
+                    <!-- Leader -->
+                    <line x1="40" y1="48" x2="40" y2="62" stroke-width="0.6" />
+                    <circle cx="40" cy="62" r="2" fill="currentColor" stroke="none" />
+                    <text x="40" y="78" text-anchor="middle" font-family="Geist Mono, monospace" font-size="9" fill="currentColor" stroke="none" letter-spacing="0.12em">04</text>
+                    <text x="40" y="90" text-anchor="middle" font-family="Geist Mono, monospace" font-size="8" fill="currentColor" stroke="none" letter-spacing="0.1em">AR / VR</text>
+                  </g>
+
+                  <!-- Device 05 · IoT HUB (bottom center) -->
+                  <g transform="translate(280 280)">
+                    <rect x="0" y="0" width="48" height="36" stroke-width="1.2" />
+                    <line x1="0" y1="8" x2="48" y2="8" stroke-width="0.6" />
+                    <circle cx="8" cy="20" r="1.5" fill="currentColor" stroke="none" />
+                    <circle cx="14" cy="20" r="1.5" stroke-width="0.6" />
+                    <circle cx="20" cy="20" r="1.5" stroke-width="0.6" />
+                    <rect x="28" y="14" width="14" height="12" stroke-width="0.6" />
+                    <!-- Signal waves -->
+                    <path d="M52 8 Q60 18 52 28" stroke-width="0.6" />
+                    <path d="M58 4 Q70 18 58 32" stroke-width="0.6" />
+                    <!-- Leader -->
+                    <line x1="24" y1="48" x2="24" y2="62" stroke-width="0.6" />
+                    <circle cx="24" cy="62" r="2" fill="currentColor" stroke="none" />
+                    <text x="24" y="78" text-anchor="middle" font-family="Geist Mono, monospace" font-size="9" fill="currentColor" stroke="none" letter-spacing="0.12em">05</text>
+                    <text x="24" y="90" text-anchor="middle" font-family="Geist Mono, monospace" font-size="8" fill="currentColor" stroke="none" letter-spacing="0.1em">IoT HUB</text>
+                  </g>
+
+                  <!-- Device 06 · ROBOT (bottom right) -->
+                  <g transform="translate(470 268)">
+                    <!-- Head -->
+                    <rect x="14" y="0" width="20" height="14" rx="2" stroke-width="1.2" />
+                    <circle cx="20" cy="7" r="1.5" fill="currentColor" stroke="none" />
+                    <circle cx="28" cy="7" r="1.5" fill="currentColor" stroke="none" />
+                    <!-- Neck -->
+                    <line x1="24" y1="14" x2="24" y2="18" stroke-width="1.2" />
+                    <!-- Torso -->
+                    <rect x="8" y="18" width="32" height="20" stroke-width="1.2" />
+                    <circle cx="24" cy="28" r="3" stroke-width="0.6" />
+                    <!-- Arms -->
+                    <line x1="8" y1="22" x2="0" y2="34" stroke-width="1.2" />
+                    <line x1="40" y1="22" x2="48" y2="34" stroke-width="1.2" />
+                    <circle cx="0" cy="34" r="2" stroke-width="0.6" />
+                    <circle cx="48" cy="34" r="2" stroke-width="0.6" />
+                    <!-- Legs -->
+                    <line x1="16" y1="38" x2="14" y2="50" stroke-width="1.2" />
+                    <line x1="32" y1="38" x2="34" y2="50" stroke-width="1.2" />
+                    <!-- Leader -->
+                    <line x1="48" y1="28" x2="68" y2="28" stroke-width="0.6" />
+                    <circle cx="68" cy="28" r="2" fill="currentColor" stroke="none" />
+                    <text x="72" y="26" font-family="Geist Mono, monospace" font-size="9" fill="currentColor" stroke="none" letter-spacing="0.12em">06</text>
+                    <text x="72" y="36" font-family="Geist Mono, monospace" font-size="8" fill="currentColor" stroke="none" letter-spacing="0.1em">ROBOT</text>
+                  </g>
+
+                  <!-- Corner annotations -->
+                  <g font-family="Geist Mono, monospace" font-size="8" fill="currentColor" stroke="none" opacity="0.6" letter-spacing="0.18em">
+                    <text x="10" y="14">FIG. 03.B · HW</text>
+                    <text x="590" y="14" text-anchor="end">EXPLODED VIEW</text>
+                    <text x="10" y="394">v.2.0 · 2026</text>
+                    <text x="590" y="394" text-anchor="end">SCALE 1:1</text>
+                  </g>
+
+                  <!-- Corner brackets -->
+                  <g stroke-width="1">
+                    <path d="M 4 4 L 24 4 M 4 4 L 4 24" />
+                    <path d="M 596 4 L 576 4 M 596 4 L 596 24" />
+                    <path d="M 4 396 L 24 396 M 4 396 L 4 376" />
+                    <path d="M 596 396 L 576 396 M 596 396 L 596 376" />
+                  </g>
+                </svg>
+              </div>
+
+              <div class="portal__foot">
+                <span class="portal__caption">6 categorias · ≈ 36 produtos</span>
+                <span class="portal__cta">Explorar mapa <span aria-hidden="true">→</span></span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- DETAIL (revealed após click) -->
+      <section class="detail" id="detail">
+        <div class="wrap">
+          <div class="detail__head">
+            <div>
+              <span class="kicker" id="detailKicker" style="color: var(--accent);">● Portal</span>
+              <h2 class="detail__title" id="detailTitle" style="margin-top: var(--s-2);">Categorias</h2>
+            </div>
+            <button class="detail__close" id="detailClose" type="button">Fechar mapa ✕</button>
+          </div>
+          <div class="detail__grid" id="detailGrid">
+            <!-- Cards renderizados via JS -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <div class="wrap">
+        <div class="colophon__grid">
+          <div>
+            <div class="colophon__title">Teknos<em>.</em></div>
+            <p style="margin-top: var(--s-3); max-width: 32ch; color: var(--bone-2); font-size: 14.5px;">
+              Publicação independente sobre tecnologia, inteligência artificial e os dispositivos que reorganizam a vida cotidiana.
+            </p>
+          </div>
+          <div class="colophon__col">
+            <h4>Edição</h4>
+            <ul>
+              <li><a href="pagina02.html">Notícias</a></li>
+              <li><a href="pagina01.html">Comparativo</a></li>
+              <li><a href="pagina04.html">Mapas</a></li>
+              <li><a href="pagina06.html">Calculadora</a></li>
+            </ul>
+          </div>
+          <div class="colophon__col">
+            <h4>Conta</h4>
+            <ul>
+              <li><a href="pagina03.html">Newsletter</a></li>
+              <li><a href="pagina05.html">Assinar</a></li>
+              <li><a href="pagina07.html">Equipe</a></li>
+            </ul>
+          </div>
+          <div class="colophon__col">
+            <h4>Colofão</h4>
+            <ul style="font-family: var(--f-mono); font-size: 12px; color: var(--bone-2);">
+              <li>Plus Jakarta Sans / display + corpo</li>
+              <li>JetBrains Mono / meta</li>
+            </ul>
+          </div>
+        </div>
+        <div class="colophon__base">
+          <span>© 2026 Teknos · Issue Nº 01 · v.2.0</span>
+          <span>FUMEC — Introdução à Programação Web</span>
+          <span>Belo Horizonte / Brasil · BR-MG</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>§ 03 · Notícias — Teknos v.2.0</title>
+    <link rel="stylesheet" href="../css/estilo.css?v=4" />
+    <script src="../js/script.js" defer></script>
+    <script src="../js/pagina02.js" defer></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap masthead__bar">
+        <span><span class="dot"></span>TEKNOS · v.2.0</span>
+        <span>ISSUE Nº 01 · MAIO 2026</span>
+        <span>§ 03 · NOTÍCIAS</span>
+        <span>P. 020 / 064</span>
+      </div>
+      <div class="wrap masthead__hero">
+        <a href="../index.html" class="masthead__logo">Teknos<span>.</span></a>
+        <div class="masthead__meta">
+          <strong>Notícias selecionadas.</strong><br />
+          O que aconteceu de relevante<br />
+          em tecnologia e IA.
+        </div>
+      </div>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span> Menu
+      </button>
+      <nav class="masthead__nav" id="nav">
+        <div class="wrap">
+          <ul>
+            <li><a href="../index.html">Capa</a></li>
+            <li><a href="pagina01.html">Comparativo</a></li>
+            <li><a href="pagina02.html" class="is-active">Notícias</a></li>
+            <li><a href="pagina04.html">Mapas</a></li>
+            <li><a href="pagina03.html">Newsletter</a></li>
+            <li><a href="pagina06.html">Calculadora</a></li>
+            <li><a href="pagina05.html">Assinatura</a></li>
+            <li><a href="pagina07.html">Equipe</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-head">
+        <div class="wrap">
+          <div class="page-head__top">
+            <span><span class="num">§ 03.00</span> · Notícias</span>
+            <span>12 histórias · Atualizado 12.05</span>
+          </div>
+          <h1>
+            O que aconteceu<br />
+            <em>esta semana.</em>
+          </h1>
+          <p class="page-head__lead">
+            Curadoria editorial das 12 histórias mais relevantes do mês.
+            Filtre por categoria ou busque por palavra-chave.
+          </p>
+        </div>
+      </section>
+
+      <section style="padding: var(--s-5) 0 var(--s-6);">
+        <div class="wrap">
+          <div class="filter-bar">
+            <div class="chips">
+              <button class="chip is-active" data-category="todas">Todas</button>
+              <button class="chip" data-category="ia">IA</button>
+              <button class="chip" data-category="hardware">Hardware</button>
+              <button class="chip" data-category="startups">Startups</button>
+              <button class="chip" data-category="regulacao">Regulação</button>
+              <button class="chip" data-category="cultura">Cultura</button>
+            </div>
+            <div class="search">
+              <input type="text" id="searchInput" placeholder="Buscar por título ou texto..." />
+            </div>
+          </div>
+
+          <div class="results-meta" id="resultsCount">Mostrando 12 de 12 histórias</div>
+
+          <div class="stories__grid" id="newsGrid">
+            <article class="story" data-category="ia">
+              <div class="story__meta">
+                <span>§ 03.01 · IA</span><span>12.05.2026</span>
+              </div>
+              <h3>OpenAI lança Sora 2 com vídeo de até 4 minutos.</h3>
+              <p>O modelo agora gera sequências de quatro minutos com consistência temporal — e marca d'água embutida em todos os frames.</p>
+              <div class="story__foot"><span class="story__tag">RELEASE</span><span>p. 021</span></div>
+            </article>
+
+            <article class="story" data-category="ia">
+              <div class="story__meta">
+                <span>§ 03.02 · IA</span><span>10.05.2026</span>
+              </div>
+              <h3>Anthropic anuncia Claude Opus 4.7 com contexto de 1M.</h3>
+              <p>Janela ampliada chega para usuários Max e API. Performance em tarefas longas teria saltado 24% no benchmark interno.</p>
+              <div class="story__foot"><span class="story__tag">RELEASE</span><span>p. 021</span></div>
+            </article>
+
+            <article class="story" data-category="hardware">
+              <div class="story__meta">
+                <span>§ 03.03 · HARDWARE</span><span>09.05.2026</span>
+              </div>
+              <h3>Apple apresenta M5 com NPU dedicada a modelos de 70B.</h3>
+              <p>Próxima geração de Macs roda Llama 70B local sem swap. Bateria perde 14%, preço sobe 9%.</p>
+              <div class="story__foot"><span class="story__tag">ANÁLISE</span><span>p. 022</span></div>
+            </article>
+
+            <article class="story" data-category="hardware">
+              <div class="story__meta">
+                <span>§ 03.04 · HARDWARE</span><span>08.05.2026</span>
+              </div>
+              <h3>NVIDIA RTX 5090 chega ao Brasil por R$ 24 mil.</h3>
+              <p>32 GB VRAM, 600W TDP, e o primeiro card pensado para inferência local de modelos gigantes em workstations.</p>
+              <div class="story__foot"><span class="story__tag">PREÇO</span><span>p. 022</span></div>
+            </article>
+
+            <article class="story" data-category="startups">
+              <div class="story__meta">
+                <span>§ 03.05 · STARTUPS</span><span>07.05.2026</span>
+              </div>
+              <h3>Perplexity capta US$ 500M e lança versão para empresas.</h3>
+              <p>Round liderado pela Nvidia e a16z. Valuation triplica em 12 meses e a empresa entra no mercado enterprise com SLA.</p>
+              <div class="story__foot"><span class="story__tag">INVESTIMENTO</span><span>p. 023</span></div>
+            </article>
+
+            <article class="story" data-category="startups">
+              <div class="story__meta">
+                <span>§ 03.06 · STARTUPS</span><span>06.05.2026</span>
+              </div>
+              <h3>Magalu lança chatbot interno baseado em Llama 405B.</h3>
+              <p>Atende 47 mil colaboradores. Roda em servidores próprios em São Paulo, sem chamadas a APIs externas.</p>
+              <div class="story__foot"><span class="story__tag">CASO BR</span><span>p. 023</span></div>
+            </article>
+
+            <article class="story" data-category="regulacao">
+              <div class="story__meta">
+                <span>§ 03.07 · REGULAÇÃO</span><span>05.05.2026</span>
+              </div>
+              <h3>ANPD publica nova diretriz para modelos generativos.</h3>
+              <p>Empresas precisam declarar uso de IA generativa que afete decisões automatizadas sobre cidadãos. Prazo: 90 dias.</p>
+              <div class="story__foot"><span class="story__tag">LEI</span><span>p. 024</span></div>
+            </article>
+
+            <article class="story" data-category="regulacao">
+              <div class="story__meta">
+                <span>§ 03.08 · REGULAÇÃO</span><span>03.05.2026</span>
+              </div>
+              <h3>UE aplica primeira multa pelo AI Act: € 35M.</h3>
+              <p>Empresa não identificou conteúdo gerado por IA em campanha pública. É a primeira aplicação efetiva da lei europeia.</p>
+              <div class="story__foot"><span class="story__tag">UE</span><span>p. 024</span></div>
+            </article>
+
+            <article class="story" data-category="cultura">
+              <div class="story__meta">
+                <span>§ 03.09 · CULTURA</span><span>02.05.2026</span>
+              </div>
+              <h3>Spotify libera playlists co-criadas com IA generativa.</h3>
+              <p>Recurso vira viral em 48h: usuários geram coletâneas a partir de prompts curtos. Indústria fonográfica reage com nota.</p>
+              <div class="story__foot"><span class="story__tag">PRODUTO</span><span>p. 025</span></div>
+            </article>
+
+            <article class="story" data-category="cultura">
+              <div class="story__meta">
+                <span>§ 03.10 · CULTURA</span><span>01.05.2026</span>
+              </div>
+              <h3>Filme inteiramente gerado por IA chega ao Cannes.</h3>
+              <p>Curta-metragem de 11 minutos é o primeiro feito 100% com Sora 2 a entrar em mostra paralela. Diretor: humano.</p>
+              <div class="story__foot"><span class="story__tag">FILME</span><span>p. 025</span></div>
+            </article>
+
+            <article class="story" data-category="ia">
+              <div class="story__meta">
+                <span>§ 03.11 · IA</span><span>29.04.2026</span>
+              </div>
+              <h3>Google integra Gemini ao Workspace por padrão.</h3>
+              <p>Resumos em Docs, prep de e-mails no Gmail e agenda inteligente entram para usuários pagos sem custo adicional.</p>
+              <div class="story__foot"><span class="story__tag">RELEASE</span><span>p. 026</span></div>
+            </article>
+
+            <article class="story" data-category="hardware">
+              <div class="story__meta">
+                <span>§ 03.12 · HARDWARE</span><span>28.04.2026</span>
+              </div>
+              <h3>Boston Dynamics testa Atlas em três fábricas no ABC.</h3>
+              <p>Primeiro piloto industrial de humanoide na América Latina. Robôs trabalham em logística interna no turno noturno.</p>
+              <div class="story__foot"><span class="story__tag">PILOTO</span><span>p. 026</span></div>
+            </article>
+          </div>
+
+          <div class="empty-state" id="emptyState">
+            <h3>Nenhuma história encontrada.</h3>
+            <p>Tente ajustar os filtros ou limpar a busca.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <div class="wrap">
+        <div class="colophon__grid">
+          <div>
+            <div class="colophon__title">Teknos<em>.</em></div>
+            <p style="margin-top: var(--s-3); max-width: 32ch; color: var(--bone-2); font-size: 14.5px;">
+              Publicação independente sobre tecnologia, inteligência artificial e os dispositivos que reorganizam a vida cotidiana.
+            </p>
+          </div>
+          <div class="colophon__col">
+            <h4>Edição</h4>
+            <ul>
+              <li><a href="pagina02.html">Notícias</a></li>
+              <li><a href="pagina01.html">Comparativo</a></li>
+              <li><a href="pagina04.html">Mapas</a></li>
+              <li><a href="pagina06.html">Calculadora</a></li>
+            </ul>
+          </div>
+          <div class="colophon__col">
+            <h4>Conta</h4>
+            <ul>
+              <li><a href="pagina03.html">Newsletter</a></li>
+              <li><a href="pagina05.html">Assinar</a></li>
+              <li><a href="pagina07.html">Equipe</a></li>
+            </ul>
+          </div>
+          <div class="colophon__col">
+            <h4>Colofão</h4>
+            <ul style="font-family: var(--f-mono); font-size: 12px; color: var(--bone-2);">
+              <li>Plus Jakarta Sans / display + corpo</li>
+              <li>JetBrains Mono / meta</li>
+            </ul>
+          </div>
+        </div>
+        <div class="colophon__base">
+          <span>© 2026 Teknos · Issue Nº 01 · v.2.0</span>
+          <span>FUMEC — Introdução à Programação Web</span>
+          <span>Belo Horizonte / Brasil · BR-MG</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

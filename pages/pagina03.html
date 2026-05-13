@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>§ 05 · Newsletter — Teknos v.2.0</title>
+    <link rel="stylesheet" href="../css/estilo.css?v=4" />
+    <script src="../js/script.js" defer></script>
+    <script src="../js/pagina03.js" defer></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap masthead__bar">
+        <span><span class="dot"></span>TEKNOS · v.2.0</span>
+        <span>ISSUE Nº 01 · MAIO 2026</span>
+        <span>§ 05 · NEWSLETTER</span>
+        <span>P. 042 / 064</span>
+      </div>
+      <div class="wrap masthead__hero">
+        <a href="../index.html" class="masthead__logo">Teknos<span>.</span></a>
+        <div class="masthead__meta">
+          <strong>Curadoria semanal.</strong><br />
+          Quinta-feira, no inbox.<br />
+          Sem spam. Cancela em 1 clique.
+        </div>
+      </div>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span> Menu
+      </button>
+      <nav class="masthead__nav" id="nav">
+        <div class="wrap">
+          <ul>
+            <li><a href="../index.html">Capa</a></li>
+            <li><a href="pagina01.html">Comparativo</a></li>
+            <li><a href="pagina02.html">Notícias</a></li>
+            <li><a href="pagina04.html">Mapas</a></li>
+            <li><a href="pagina03.html" class="is-active">Newsletter</a></li>
+            <li><a href="pagina06.html">Calculadora</a></li>
+            <li><a href="pagina05.html">Assinatura</a></li>
+            <li><a href="pagina07.html">Equipe</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <div class="wrap newsletter-grid">
+        <aside class="newsletter-pitch">
+          <span class="kicker kicker--accent">§ 05.00 · Newsletter</span>
+          <h1 style="font-family: var(--f-display); font-size: clamp(40px, 7vw, 96px); line-height: 0.92; letter-spacing: -0.04em; font-variation-settings: 'opsz' 96, 'wdth' 100, 'wght' 500;">
+            Receba o futuro<br /><em style="font-style:normal; font-variation-settings:'opsz' 96,'wdth' 75,'wght' 400; color:var(--ink-2);">no seu inbox.</em>
+          </h1>
+          <p style="margin-top: var(--s-4); font-size: clamp(16px, 1.3vw, 19px); max-width: 48ch;">
+            Análises profundas, notícias selecionadas a dedo e tendências
+            de tecnologia direto na sua caixa de entrada. Sem spam,
+            sem fluff — só o que importa.
+          </p>
+
+          <ul class="newsletter-perks">
+            <li><span>Curadoria semanal de notícias técnicas.</span></li>
+            <li><span>Análises exclusivas para assinantes.</span></li>
+            <li><span>Acesso antecipado a comparativos.</span></li>
+            <li><span>Cancele quando quiser, em um clique.</span></li>
+          </ul>
+
+          <div class="social-proof">
+            Junte-se a <strong>+12.847 leitores</strong>
+          </div>
+        </aside>
+
+        <section>
+          <form id="newsletterForm" class="newsletter-form" novalidate>
+            <div class="field">
+              <label for="nome">[ 01 ] Como devemos te chamar?</label>
+              <input type="text" id="nome" name="nome" placeholder="Nome completo" autocomplete="name" />
+            </div>
+
+            <div class="field">
+              <label for="email">[ 02 ] Seu melhor e-mail</label>
+              <input type="email" id="email" name="email" placeholder="voce@email.com" autocomplete="email" />
+            </div>
+
+            <fieldset class="field field--group">
+              <legend>[ 03 ] Com que frequência?</legend>
+              <label class="radio"><input type="radio" name="frequencia" value="diaria" /><span class="radio__mark"></span><span>Diária · resumo todas as manhãs</span></label>
+              <label class="radio"><input type="radio" name="frequencia" value="semanal" checked /><span class="radio__mark"></span><span>Semanal · toda quinta</span></label>
+              <label class="radio"><input type="radio" name="frequencia" value="mensal" /><span class="radio__mark"></span><span>Mensal · primeira segunda do mês</span></label>
+            </fieldset>
+
+            <fieldset class="field field--group interesses-group">
+              <legend>[ 04 ] Sobre o que quer ler?</legend>
+              <label class="check"><input type="checkbox" name="interesses" value="ia" /><span class="check__mark"></span><span>Inteligência Artificial</span></label>
+              <label class="check"><input type="checkbox" name="interesses" value="hardware" /><span class="check__mark"></span><span>Hardware &amp; Chips</span></label>
+              <label class="check"><input type="checkbox" name="interesses" value="startups" /><span class="check__mark"></span><span>Startups &amp; Negócios</span></label>
+              <label class="check"><input type="checkbox" name="interesses" value="tutoriais" /><span class="check__mark"></span><span>Tutoriais &amp; Código</span></label>
+              <label class="check"><input type="checkbox" name="interesses" value="tendencias" /><span class="check__mark"></span><span>Tendências de mercado</span></label>
+            </fieldset>
+
+            <label class="check" style="margin-top: 0.5rem; border: 1px solid var(--ink); padding: 12px; background: var(--bone-2);">
+              <input type="checkbox" id="termos" name="termos" />
+              <span class="check__mark"></span>
+              <span style="font-size: 13px; color: var(--ink);">Concordo em receber e-mails da Teknos e aceito a <a href="#" style="text-decoration: underline; color: var(--ink);">política de privacidade</a>.</span>
+            </label>
+
+            <button type="submit" class="btn btn--accent" style="justify-content: center; padding: 16px; margin-top: var(--s-3);">
+              Inscrever-se gratuitamente <span class="arrow">→</span>
+            </button>
+          </form>
+
+          <div id="successState" class="success-state" style="display:none;">
+            <span class="kicker">● Confirmado</span>
+            <h2 style="margin-top: var(--s-3);">Inscrição confirmada.</h2>
+            <p style="font-size: 15px;">
+              Enviamos um e-mail de boas-vindas para
+              <strong id="successEmail">voce@email.com</strong>. Confira sua caixa de entrada — pode chegar como promoção.
+            </p>
+            <a href="../index.html" class="btn btn--solid">Voltar à capa</a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="colophon">
+      <div class="wrap">
+        <div class="colophon__grid">
+          <div>
+            <div class="colophon__title">Teknos<em>.</em></div>
+            <p style="margin-top: var(--s-3); max-width: 32ch; color: var(--bone-2); font-size: 14.5px;">
+              Publicação independente sobre tecnologia, inteligência artificial e os dispositivos que reorganizam a vida cotidiana.
+            </p>
+          </div>
+          <div class="colophon__col">
+            <h4>Edição</h4>
+            <ul>
+              <li><a href="pagina02.html">Notícias</a></li>
+              <li><a href="pagina01.html">Comparativo</a></li>
+              <li><a href="pagina04.html">Mapas</a></li>
+              <li><a href="pagina06.html">Calculadora</a></li>
+            </ul>
+          </div>
+          <div class="colophon__col">
+            <h4>Conta</h4>
+            <ul>
+              <li><a href="pagina03.html">Newsletter</a></li>
+              <li><a href="pagina05.html">Assinar</a></li>
+              <li><a href="pagina07.html">Equipe</a></li>
+            </ul>
+          </div>
+          <div class="colophon__col">
+            <h4>Colofão</h4>
+            <ul style="font-family: var(--f-mono); font-size: 12px; color: var(--bone-2);">
+              <li>Plus Jakarta Sans / display + corpo</li>
+              <li>JetBrains Mono / meta</li>
+            </ul>
+          </div>
+        </div>
+        <div class="colophon__base">
+          <span>© 2026 Teknos · Issue Nº 01 · v.2.0</span>
+          <span>FUMEC — Introdução à Programação Web</span>
+          <span>Belo Horizonte / Brasil · BR-MG</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>§ 02 · Comparativo — Teknos v.2.0</title>
+    <link rel="stylesheet" href="../css/estilo.css?v=4" />
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap masthead__bar">
+        <span><span class="dot"></span>TEKNOS · v.2.0</span>
+        <span>ISSUE Nº 01 · MAIO 2026</span>
+        <span>§ 02 · COMPARATIVO</span>
+        <span>P. 012 / 064</span>
+      </div>
+      <div class="wrap masthead__hero">
+        <a href="../index.html" class="masthead__logo">Teknos<span>.</span></a>
+        <div class="masthead__meta">
+          <strong>Comparativo técnico.</strong><br />
+          Modelos de IA e dispositivos<br />
+          em dados, não em opinião.
+        </div>
+      </div>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span> Menu
+      </button>
+      <nav class="masthead__nav" id="nav">
+        <div class="wrap">
+          <ul>
+            <li><a href="../index.html">Capa</a></li>
+            <li><a href="pagina01.html" class="is-active">Comparativo</a></li>
+            <li><a href="pagina02.html">Notícias</a></li>
+            <li><a href="pagina04.html">Mapas</a></li>
+            <li><a href="pagina03.html">Newsletter</a></li>
+            <li><a href="pagina06.html">Calculadora</a></li>
+            <li><a href="pagina05.html">Assinatura</a></li>
+            <li><a href="pagina07.html">Equipe</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-head">
+        <div class="wrap">
+          <div class="page-head__top">
+            <span><span class="num">§ 02.00</span> · Comparativo técnico</span>
+            <span>2 tabelas · 18 entradas</span>
+          </div>
+          <h1>
+            Dados.<br />
+            <em>Não opinião.</em>
+          </h1>
+          <p class="page-head__lead">
+            Tudo o que conseguimos verificar nas documentações
+            oficiais e nas tabelas de preço públicas até a data desta edição.
+            Os números mudam — esta tabela é um corte de tempo.
+          </p>
+        </div>
+      </section>
+
+      <section class="compare-section">
+        <div class="wrap">
+          <div class="compare-section__head">
+            <h2>Modelos de IA<br /><em style="font-style:normal; font-variation-settings:'opsz' 64,'wdth' 75,'wght' 400; color:var(--ink-2);">/ generative models</em></h2>
+            <span class="kicker">Tabela 01 · 9 modelos</span>
+          </div>
+          <div class="table-scroll">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Modelo</th>
+                  <th>Provedor</th>
+                  <th>Janela de contexto</th>
+                  <th>Custo entrada *</th>
+                  <th>Custo saída *</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="name">GPT-4o</td><td>OpenAI</td><td class="mono">128k tokens</td><td class="mono">$2,50</td><td class="mono">$10,00</td><td><span class="badge badge--blue">Estável</span></td></tr>
+                <tr><td class="name">GPT-4o mini</td><td>OpenAI</td><td class="mono">128k tokens</td><td class="mono">$0,15</td><td class="mono">$0,60</td><td><span class="badge badge--blue">Estável</span></td></tr>
+                <tr><td class="name">Claude Opus 4</td><td>Anthropic</td><td class="mono">200k tokens</td><td class="mono">$15,00</td><td class="mono">$75,00</td><td><span class="badge badge--violet">Topo</span></td></tr>
+                <tr><td class="name">Claude Sonnet 4</td><td>Anthropic</td><td class="mono">200k tokens</td><td class="mono">$3,00</td><td class="mono">$15,00</td><td><span class="badge badge--violet">Recomendado</span></td></tr>
+                <tr><td class="name">Claude Haiku 4.5</td><td>Anthropic</td><td class="mono">200k tokens</td><td class="mono">$1,00</td><td class="mono">$5,00</td><td><span class="badge badge--emerald">Rápido</span></td></tr>
+                <tr><td class="name">Gemini 1.5 Pro</td><td>Google</td><td class="mono">2M tokens</td><td class="mono">$1,25</td><td class="mono">$5,00</td><td><span class="badge badge--blue">Estável</span></td></tr>
+                <tr><td class="name">Gemini 1.5 Flash</td><td>Google</td><td class="mono">1M tokens</td><td class="mono">$0,075</td><td class="mono">$0,30</td><td><span class="badge badge--emerald">Econômico</span></td></tr>
+                <tr><td class="name">DeepSeek V3</td><td>DeepSeek</td><td class="mono">128k tokens</td><td class="mono">$0,27</td><td class="mono">$1,10</td><td><span class="badge badge--cyan">Open</span></td></tr>
+                <tr><td class="name">Llama 3.1 405B</td><td>Meta</td><td class="mono">128k tokens</td><td class="mono">$5,00</td><td class="mono">$5,00</td><td><span class="badge badge--cyan">Open</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="compare-note">* Preço por milhão de tokens — USD · Fonte: tabelas públicas dos provedores</p>
+        </div>
+      </section>
+
+      <section class="compare-section">
+        <div class="wrap">
+          <div class="compare-section__head">
+            <h2>Smartphones flagship<br /><em style="font-style:normal; font-variation-settings:'opsz' 64,'wdth' 75,'wght' 400; color:var(--ink-2);">/ 2026 lineup</em></h2>
+            <span class="kicker">Tabela 02 · 9 modelos</span>
+          </div>
+          <div class="table-scroll">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Aparelho</th>
+                  <th>Chip</th>
+                  <th>Tela</th>
+                  <th>RAM</th>
+                  <th>Preço BR</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="name">iPhone 16 Pro Max</td><td class="mono">A18 Pro</td><td class="mono">6,9" 120Hz</td><td class="mono">8 GB</td><td class="mono">R$ 12.499</td><td><span class="badge badge--amber">Lançamento</span></td></tr>
+                <tr><td class="name">Galaxy S25 Ultra</td><td class="mono">SD 8 Gen 4</td><td class="mono">6,8" 120Hz</td><td class="mono">12 GB</td><td class="mono">R$ 11.999</td><td><span class="badge badge--amber">Lançamento</span></td></tr>
+                <tr><td class="name">Pixel 9 Pro</td><td class="mono">Tensor G4</td><td class="mono">6,3" 120Hz</td><td class="mono">16 GB</td><td class="mono">R$ 9.499</td><td><span class="badge badge--emerald">Disponível</span></td></tr>
+                <tr><td class="name">Xiaomi 15 Ultra</td><td class="mono">SD 8 Gen 4</td><td class="mono">6,7" 120Hz</td><td class="mono">16 GB</td><td class="mono">R$ 8.299</td><td><span class="badge badge--ghost">Importado</span></td></tr>
+                <tr><td class="name">OnePlus 13</td><td class="mono">SD 8 Gen 4</td><td class="mono">6,8" 120Hz</td><td class="mono">16 GB</td><td class="mono">R$ 7.499</td><td><span class="badge badge--ghost">Importado</span></td></tr>
+                <tr><td class="name">Nothing Phone 3</td><td class="mono">SD 8s Gen 3</td><td class="mono">6,7" 120Hz</td><td class="mono">12 GB</td><td class="mono">R$ 6.999</td><td><span class="badge badge--sky">Pré-venda</span></td></tr>
+                <tr><td class="name">Motorola Edge 60</td><td class="mono">SD 8s Gen 3</td><td class="mono">6,7" 144Hz</td><td class="mono">12 GB</td><td class="mono">R$ 5.299</td><td><span class="badge badge--emerald">Disponível</span></td></tr>
+                <tr><td class="name">Samsung Z Fold 6</td><td class="mono">SD 8 Gen 3</td><td class="mono">7,6" dobrável</td><td class="mono">12 GB</td><td class="mono">R$ 14.999</td><td><span class="badge badge--violet">Premium</span></td></tr>
+                <tr><td class="name">Asus ROG Phone 9</td><td class="mono">SD 8 Gen 4</td><td class="mono">6,78" 165Hz</td><td class="mono">16 GB</td><td class="mono">R$ 9.999</td><td><span class="badge badge--rose">Gamer</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="compare-note">* Preços médios em maio de 2026 · Sujeitos a câmbio e disponibilidade local</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <div class="wrap">
+        <div class="colophon__grid">
+          <div>
+            <div class="colophon__title">Teknos<em>.</em></div>
+            <p style="margin-top: var(--s-3); max-width: 32ch; color: var(--bone-2); font-size: 14.5px;">
+              Publicação independente sobre tecnologia, inteligência artificial e os dispositivos que reorganizam a vida cotidiana.
+            </p>
+          </div>
+          <div class="colophon__col">
+            <h4>Edição</h4>
+            <ul>
+              <li><a href="pagina02.html">Notícias</a></li>
+              <li><a href="pagina01.html">Comparativo</a></li>
+              <li><a href="pagina04.html">Mapas</a></li>
+              <li><a href="pagina06.html">Calculadora</a></li>
+            </ul>
+          </div>
+          <div class="colophon__col">
+            <h4>Conta</h4>
+            <ul>
+              <li><a href="pagina03.html">Newsletter</a></li>
+              <li><a href="pagina05.html">Assinar</a></li>
+              <li><a href="pagina07.html">Equipe</a></li>
+            </ul>
+          </div>
+          <div class="colophon__col">
+            <h4>Colofão</h4>
+            <ul style="font-family: var(--f-mono); font-size: 12px; color: var(--bone-2);">
+              <li>Plus Jakarta Sans / display + corpo</li>
+              <li>JetBrains Mono / meta</li>
+            </ul>
+          </div>
+        </div>
+        <div class="colophon__base">
+          <span>© 2026 Teknos · Issue Nº 01 · v.2.0</span>
+          <span>FUMEC — Introdução à Programação Web</span>
+          <span>Belo Horizonte / Brasil · BR-MG</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

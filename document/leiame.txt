@@ -1,0 +1,136 @@
+================================================================
+  TEKNOS · v.2.0 — REVISTA DIGITAL SOBRE TECNOLOGIA E IA
+  Versão 2 · Conceito "Operating System Editorial"
+  Maio · 2026
+================================================================
+
+SOBRE ESTA VERSÃO
+-----------------
+Esta é a segunda iteração visual do projeto Teknos. A primeira
+versão (em /teknos/) tem uma identidade de revista impressa
+clássica — Fraunces serifada, paleta bege e terracota, textura
+de papel. Esta V2 propõe a leitura oposta: a revista como
+manual técnico de um sistema operacional futuro.
+
+Direção criativa:
+  - Sem cara de "site gamer" ou "site escuro com neon"
+  - Sem visual infantil, sem excesso de cor
+  - Futurista no sentido editorial — referências em Linear,
+    Stripe Press, Offscreen Magazine, Are.na e nos manuais
+    técnicos da Braun reinterpretados
+
+ESTRUTURA DE ARQUIVOS
+---------------------
+teknos-v2/
+  ├── index.html               Capa
+  ├── README.md
+  ├── css/
+  │   └── estilo.css           ~ 900 linhas, design system
+  ├── js/
+  │   ├── script.js            Menu mobile (burger)
+  │   ├── pagina02.js          Filtros de notícias
+  │   ├── pagina03.js          Validação do form newsletter
+  │   ├── pagina04.js          Portais (IA / Dispositivos)
+  │   ├── pagina05.js          FAQ accordion
+  │   └── pagina06.js          Calculadora + gráfico
+  ├── pages/
+  │   ├── pagina01.html        § 02 · Comparativo
+  │   ├── pagina02.html        § 03 · Notícias
+  │   ├── pagina03.html        § 05 · Newsletter
+  │   ├── pagina04.html        § 04 · Mapas (2 portais SVG)
+  │   ├── pagina05.html        § 07 · Assinatura
+  │   ├── pagina06.html        § 06 · Calculadora
+  │   └── pagina07.html        § 08 · Equipe
+  ├── document/
+  │   └── leiame.txt           Este arquivo
+  └── images/
+      └── README.md            Todas as ilustrações são SVG inline
+
+SISTEMA DE DESIGN
+-----------------
+Paleta (deliberadamente restrita):
+  --bone     #F4F1EA   off-white quente (background)
+  --bone-2   #ECE7DA   bone secundário
+  --ink      #0E1014   slate quase-preto (texto, seções escuras)
+  --ink-2    #4B4E55   slate médio (hierarquia)
+  --ink-3    #888A8F   slate claro (meta)
+  --rule     #C9C5BA   linhas de grid e divisores
+  --accent   #C7F23B   lime sinalética (única "voz alta")
+  --signal   #FF4D2E   coral, usado raramente
+
+Tipografia (Google Fonts):
+  Display:  Bricolage Grotesque (variable opsz + wdth + wght)
+  Corpo:    Inter Tight
+  Mono:     Geist Mono (metadados, números, codes)
+
+Sistema visual:
+  - Grid de 12 colunas visível em algumas seções
+  - Metadados onipresentes em mono (§ 01, p.038, v.2.0)
+  - Cantos retos — border-radius: 0 em quase tudo
+  - Hairlines (1px solid var(--rule)) como elemento estrutural
+  - Diagramas técnicos em SVG (axonometria, exploded view)
+  - Modo escuro localizado em seções específicas
+  - Cursor crosshair em zonas interativas (portais)
+  - Transições sutis em font-variation-settings no hover
+
+FUNCIONALIDADES INTERATIVAS
+---------------------------
+1. Menu mobile (todas as páginas)
+   - Burger button em ≤ 880px
+   - aria-expanded, fecha ao clicar em link
+
+2. Notícias (pagina02.html)
+   - Filtragem por categoria (chips)
+   - Busca por título ou texto
+   - Empty state quando nada bate
+
+3. Newsletter (pagina03.html)
+   - Validação client-side:
+     * Nome com pelo menos 2 palavras
+     * E-mail no formato correto
+     * Pelo menos 1 interesse marcado
+     * Termos aceitos
+   - Success state após submit válido
+
+4. Mapas (pagina04.html) — destaque desta versão
+   - 2 portais SVG com fundo transparente (stroke only)
+   - Portal A · IA: diagrama radial com 6 nós conectados
+   - Portal B · Dispositivos: exploded view de 6 produtos
+   - Click em qualquer portal abre grid de 6 categorias
+   - Tema invertido na seção de detalhes
+
+5. Calculadora (pagina06.html)
+   - Cálculo de custo por requisição / dia / mês / ano
+   - Conversão USD → BRL (taxa fixa: 5,80)
+   - 9 modelos de IA pré-cadastrados
+   - Gráfico de barras comparativo em tempo real
+
+6. Assinatura (pagina05.html)
+   - 3 cards de plano (Gratuito / Premium / Pro)
+   - FAQ accordion (clique para expandir)
+
+ACESSIBILIDADE
+--------------
+- Estrutura semântica (header, nav, main, section, article, footer)
+- Labels associados a inputs
+- aria-expanded no burger
+- aria-label nos botões dos portais
+- :focus-visible com outline verde
+- prefers-reduced-motion respeitado
+- Contraste AAA no texto principal
+
+COMO RODAR
+----------
+Basta abrir index.html no navegador (Chrome, Safari, Firefox).
+Funciona 100% offline. Não requer servidor.
+
+Para navegação entre páginas:
+  index.html → pages/pagina*.html
+Os links são relativos e funcionam em qualquer ambiente.
+
+AUTOR
+-----
+Hermes Neto
+FUMEC — Introdução à Programação Web
+Maio · 2026
+Belo Horizonte / Brasil
